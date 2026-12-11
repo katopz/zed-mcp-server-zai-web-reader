@@ -95,3 +95,15 @@ cargo build
 ## License
 
 MIT
+## Citation
+
+If you use zed-mcp-server-zai-web-reader in your work, cite it:
+
+```bibtex
+@misc{zed-mcp-server-zai-web-reader-2026,
+    author={RIIR AI},
+    title={{zed-mcp-server-zai-web-reader}},
+    year={2026},
+    howpublished={\url{https://github.com/katopz/zed-mcp-server-zai-web-reader}},
+}
+```
